@@ -1,4 +1,4 @@
-import Form from '@contexis/wp-ui/form';
+import { Form } from '@contexis/wp-ui/form';
 import { createRoot } from '@wordpress/element';
 import './frontend.scss';
 

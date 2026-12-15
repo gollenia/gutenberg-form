@@ -2,6 +2,12 @@
 
 Alle wesentlichen Änderungen an CTX Form werden hier dokumentiert.
 
+## 1.3.4 – 2026-12-15
+
+### Fixed
+
+- React-Fehler beim Laden von Formularen mit der gemeinsamen wp-ui-Runtime behoben.
+
 ## 1.3.3 – 2026-11-27
 
 ### Fixed
