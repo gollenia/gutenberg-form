@@ -2,6 +2,17 @@
 
 Alle wesentlichen Änderungen an CTX Form werden hier dokumentiert.
 
+## 1.3.5 – 2026-12-15
+
+### Changed
+
+- GitHub-Updater auf 0.4.2 aktualisiert, einschließlich manueller Updateprüfung
+  und Unterstützung für Release-Tags mit `v`.
+- Erfolgsnachrichten lassen sich in den Formulareinstellungen bearbeiten. Neue
+  Formulare zeigen eine Standardnachricht; bestehende Feedback-Blöcke bleiben erhalten.
+- Die Erfolgsanzeige behält mindestens die Höhe des Formulars und wächst bei langen
+  Nachrichten mit. Der Tastaturfokus wechselt zur Bestätigung.
+
 ## 1.3.4 – 2026-12-15
 
 ### Fixed

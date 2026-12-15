@@ -13,6 +13,11 @@ final class ResponseContent
 			return false;
 		}
 
+		$message = trim((string) get_post_meta($id, '_feedback_message', true));
+		if ($message !== '') {
+			return self::format_message($message);
+		}
+
 		$blocks = parse_blocks($form->post_content);
 		$formContainer = self::searchRecursiveBlock(
 			$blocks,
@@ -20,7 +25,7 @@ final class ResponseContent
 		);
 
 		if (!$formContainer) {
-			return false;
+			return self::format_message(__('Thank you for your message.', 'gutenberg-form'));
 		}
 
 		$responseBlock = self::searchRecursiveBlock(
@@ -36,10 +41,15 @@ final class ResponseContent
 		}
 
 		if (!$responseBlock) {
-			return false;
+			return self::format_message(__('Thank you for your message.', 'gutenberg-form'));
 		}
 
 		return ['html' => render_block($responseBlock), 'attributes' => $responseBlock['attrs']];
+	}
+
+	private static function format_message(string $message): array
+	{
+		return ['html' => '<div class="gbf-success-message">' . wpautop(wp_kses_post($message)) . '</div>', 'attributes' => []];
 	}
 
 	private static function searchRecursiveBlock(array $blocks, string $blockName): array|false

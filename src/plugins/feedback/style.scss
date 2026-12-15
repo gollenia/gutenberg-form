@@ -1,0 +1,12 @@
+.gbf-feedback-editor {
+	border: 1px solid #949494;
+	border-radius: 2px;
+
+	.components-toolbar { border: 0; border-bottom: 1px solid #ddd; }
+	.tiptap { min-height: 6rem; padding: 0.6rem; outline-offset: -2px; }
+	.tiptap p { margin: 0 0 0.5rem; }
+	.tiptap p:last-child { margin-bottom: 0; }
+
+	&__link { padding: 1rem; width: 18rem; }
+	&__help { color: #50575e; font-size: 12px; }
+}

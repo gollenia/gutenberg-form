@@ -22,6 +22,7 @@ final class FormMeta
 			['_form_submit_title', 'string', __('Send', 'gutenberg-form')],
 			['_form_submit_align', 'string', 'right'],
 			['_feedback_form_collapse', 'boolean', false],
+			['_feedback_message', 'string', ''],
 		];
 
 		foreach ($metaItems as $meta) {
@@ -29,7 +30,7 @@ final class FormMeta
 				'type' => $meta[1],
 				'single' => true,
 				'default' => $meta[2],
-				'sanitize_callback' => '',
+				'sanitize_callback' => $meta[0] === '_feedback_message' ? 'wp_kses_post' : '',
 				'auth_callback' => static function () {
 					return current_user_can('edit_posts');
 				},

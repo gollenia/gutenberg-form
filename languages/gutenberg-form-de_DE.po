@@ -918,3 +918,39 @@ msgstr "Ermöglicht dem Benutzer, einen längeren Text einzugeben"
 #~ msgstr ""
 #~ "Sie haben eine neue Nachricht von Ihrem Website-Kontaktformular erhalten. "
 #~ "Dies sind die Werte, die der Benutzer ausgefüllt hat:<br/><br/>{full_data}"
+
+#: build/index.js:1
+msgid "Feedback formatting"
+msgstr "Feedback formatieren"
+
+#: build/index.js:1
+msgid "Bold"
+msgstr "Fett"
+
+#: build/index.js:1
+msgid "Italic"
+msgstr "Kursiv"
+
+#: build/index.js:1
+msgid "Link"
+msgstr "Link"
+
+#: build/index.js:1
+msgid "Link URL"
+msgstr "Link-Adresse"
+
+#: build/index.js:1
+msgid "Apply"
+msgstr "Übernehmen"
+
+#: build/index.js:1
+msgid "Message after successful submission"
+msgstr "Nachricht nach erfolgreichem Absenden"
+
+#: build/index.js:1
+msgid "This form currently uses its existing feedback blocks. Enter a message here to replace them."
+msgstr "Dieses Formular verwendet derzeit seine bestehenden Feedback-Blöcke. Gib hier eine Nachricht ein, um sie zu ersetzen."
+
+#: build/index.js:1
+msgid "Leave empty to use the default message: Thank you for your message."
+msgstr "Leer lassen, um die Standardnachricht zu verwenden: Vielen Dank für deine Nachricht."

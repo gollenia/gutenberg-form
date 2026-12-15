@@ -27,6 +27,16 @@ const gbfInit = (): void => {
 				submitUrl={submitUrl}
 				extraData={{ id, page_id: pageId }}
 				validate={true}
+				onStateChange={(status) => {
+					if (status !== 'SUCCESS') return;
+					requestAnimationFrame(() => {
+						const response = form.querySelector<HTMLElement>(
+							'.ctx-form__response--show',
+						);
+						response?.setAttribute('tabindex', '-1');
+						response?.focus();
+					});
+				}}
 			/>,
 		);
 	});

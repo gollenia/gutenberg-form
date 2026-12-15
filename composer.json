@@ -1,7 +1,7 @@
 {
     "name": "contexis/gutenberg-form",
     "description": "WordPress plugin to create forms with Gutenberg blocks",
-    "version": "1.3.4",
+    "version": "1.3.5",
     "type": "wordpress-plugin",
     "license": "GPL-2.0-or-later",
     "repositories": [
@@ -11,7 +11,7 @@
         }
     ],
     "require": {
-        "contexis/wp-github-updater": "^0.3.3",
+        "contexis/wp-github-updater": "^0.4.2",
         "ueberdosis/tiptap-php": "^2.1"
     },
     "autoload": {
